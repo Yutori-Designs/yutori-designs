@@ -9,9 +9,7 @@ const services = [
   "Home Interiors",
   "Design & Space Planning",
   "Turn Key Project Implementation",
-
-  
-
+  "Others"
 ];
 
 export default function ContactForm() {

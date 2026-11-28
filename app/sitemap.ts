@@ -35,6 +35,7 @@ const paths = [
   "/blogs/mangalore-architects",
   "/blogs/interior-designers-mangalore",
   "/blogs/luxury-interior-designers-mangalore",
+  "/our-projects/hakuna-matata-manipal",
   "/our-projects/carpe-diem-coastal-villa-mattu",
   "/our-projects/hotel-Jewel-Park-hemmady",
   "/our-projects/xpheno-manipal-office",
@@ -58,6 +59,7 @@ const paths = [
   "/our-projects/sangolda-residences",
   "/our-projects/kadri-enclave-residences",
   "/our-projects/tc-palya-apartment",
+
   "/our-team/dakshath-m-kidiyoor",
   "/our-team/sundeep-leo-almeida",
 ];

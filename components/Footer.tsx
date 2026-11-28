@@ -11,6 +11,26 @@ function InstagramIcon() {
   );
 }
 
+function PinterestIcon() {
+  return (
+    <svg
+      width="17"
+      height="17"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M8.5 21l2.2-8.5" />
+      <path d="M10.1 14.5c.8 1.4 2 2.1 3.6 2.1 3.3 0 5.3-2.9 5.3-6.2 0-3.8-2.8-6.4-6.7-6.4-4.3 0-7 3-7 6.7 0 1.7.7 3.3 2.1 4" />
+      <path d="M10.7 11.9c0-1.8.8-3.2 2.2-3.2 1.1 0 1.7.8 1.7 1.9 0 1.5-.8 4-2.2 4-1 0-1.7-1.1-1.7-2.7" />
+    </svg>
+  );
+}
+
+
 function FacebookIcon() {
   return (
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -59,6 +79,16 @@ export default function Footer() {
               className="w-10 h-10 rounded-full border border-paper/20 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-colors"
             >
               <FacebookIcon />
+            </a>
+
+            <a
+              href="https://pin.it/2SkXbBBiq"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Pinterest"
+              className="w-10 h-10 rounded-full border border-paper/20 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-colors"
+            >
+              <PinterestIcon />
             </a>
             <a
               href="https://www.youtube.com/@yutoridesigns"

@@ -22,6 +22,28 @@ export interface Project {
 export const projects: Project[] = [
 
 
+
+  {
+  id: "hakuna-matata-manipal",
+  title: "Hakuna Matata, Manipal, Udupi",
+  description:
+    "Yutori Designs designed and executed the renovation of the party hall at Hakuna Matata, Manipal, creating an inviting and functional space for celebrations and gatherings. The project brings together thoughtfully planned interiors, contemporary design elements and carefully executed details to enhance the overall guest experience. From design conceptualisation to final execution, every element was planned to give the space a fresh and welcoming identity.",
+  seoTitle: "Interior Designers in Manipal | Hakuna Matata Party Hall",
+  seoDescription:
+    "Explore Yutori Designs' party hall renovation at Hakuna Matata, Manipal. A thoughtfully designed and executed celebration space combining functionality, contemporary interiors and inviting aesthetics.",
+  location: "Manipal, Udupi",
+  category: "Commercial spaces",
+  cover: "/images/projects/Hakuna-matata/Hakuna-matata-manipal.jpg",
+  gallery: [
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-1.jpg",
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-2.jpg",
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-3.jpg",
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-4.jpg",
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-5.jpg",
+    "/images/projects/Hakuna-matata/Hakuna-matata-manipal-6.jpg", 
+  ]
+},
+
   {
     id: "carpe-diem-coastal-villa-mattu",
     title: "Carpe Diem Luxury Coastal Villa, Mattu, Udupi",
@@ -35,10 +57,9 @@ export const projects: Project[] = [
     cover: "/images/projects/Carpediem-mattu/carpediem-mattu.jpg",
     gallery: [
       "/images/projects/Carpediem-mattu/carpediem-mattu-1.jpg",
-      "/images/projects/Carpediem-mattu/carpediem-mattu-12.jpg",
+     "/images/projects/Carpediem-mattu/carpediem-mattu-14.jpg",
       "/images/projects/Carpediem-mattu/carpediem-mattu-13.jpg",
-      "/images/projects/Carpediem-mattu/carpediem-mattu-14.jpg",
-      "/images/projects/Carpediem-mattu/carpediem-mattu-15.jpg",
+       "/images/projects/Carpediem-mattu/carpediem-mattu-12.jpg",
       "/images/projects/Carpediem-mattu/carpediem-mattu-2.jpg",
       "/images/projects/Carpediem-mattu/carpediem-mattu-4.jpg",
       "/images/projects/Carpediem-mattu/carpediem-mattu-3.jpg",
